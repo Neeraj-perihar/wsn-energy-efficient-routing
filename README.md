@@ -1,6 +1,8 @@
 # WSN 25-30% Implementation
 **Design and Simulation of an Energy-Efficient Routing Protocol for Wireless Sensor Networks**
 
+WSN Simulation with Energy-Efficient Routing – Major Project Group G414, GLA University.
+
 First milestone (about 25-30%) of the B.Tech major project. It builds the foundation only: network deployment, node model, a simple energy model, a few simulation rounds and visualization.
 
 ## Installation (Windows 11)
